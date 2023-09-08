@@ -9,4 +9,4 @@
 * [[Data input via the excel sheet]]
 * [[Additional image analysis]]
    * [[Line profile analysis| Code structure#Line profile analysis]]
-* [[Importance of tissue equivalent phantoms]]
+* [[Importance of tissue‐equivalent phantoms]]
