@@ -26,7 +26,10 @@ Figure 1: Influence of the phantom and calibration method choice on the generate
 
 ### References 
 [1]	Gomà C, Almeida IP, Verhaegen F. Revisiting the single-energy CT calibration for proton therapy treatment planning: A critical look at the stoichiometric method. Phys Med Biol 2018;63:235011. https://doi.org/10.1088/1361-6560/aaede5.
+
 [2]	Schneider U, Pedroni E, Lomax A. The calibration of CT Hounsfield units for radiotherapy treatment planning. Phys Med Biol 1996;41:111–24. https://doi.org/10.1088/0031-9155/41/1/009.
+
 [3]	Ödén J, Zimmerman J, Poludniowski G. Comparison of CT-number parameterization models for stoichiometric CT calibration in proton therapy. Phys Medica 2018;47:42–9. https://doi.org/10.1016/j.ejmp.2018.02.016.
+
 [4]	Woodard HQ, White DR. The composition of body tissues. Br J Radiol 1986;59:1209–18. https://doi.org/10.1259/0007-1285-59-708-1209.
 
