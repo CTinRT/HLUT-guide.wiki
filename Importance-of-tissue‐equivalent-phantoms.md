@@ -21,7 +21,7 @@ All three datapoints are well-described by the HLUT curves generated with the ti
 
 ![grafik](https://github.com/CTinRT/HLUT-guide/assets/118700879/6ad536cf-a01c-4eb1-9d6f-fecbfe30423a)
 
-**Figure 1: **Influence of the phantom and calibration method choice on the generated Hounsfield look-up table (HLUT).
+Figure 1: Influence of the phantom and calibration method choice on the generated Hounsfield look-up table (HLUT).
 
 
 ### References 
