@@ -1,11 +1,11 @@
 # Excel Sheet overview
-The center-specific phantom CT data is imported via the prepared excel sheets. The exemplary Excel files, prepared for three different CT scanners, each contain five sheets:
+The center-specific phantom CT data is imported via the prepared excel files. The exemplary Excel files, each contain five sheets:
 
 * README: Which explains in detail how to adjust the Excel file for the user-specific data. Please read this before adjusting the data in the other sheets.
-* CTnumbers: A list of the used phantom inserts with measured CT numbers in the head and body geometry as well as for additional evaluation measurements. Fields that need to be filled by the user are highlighted in orange.
-* PhantomInserts: A list of the used phantom inserts and their material parameters. Fields that need to be filled by the user are highlighted. If changes in the listed mass densities are observed, the respective elemental composition also needs to be checked.
-* TabulatedHumanTissues: The material parameters for the tabulated human tissues of a subset of the tissues described by Woodard and White (1986). DOI: https://doi.org/10.1259/0007-1285-59-708-1209.
-* ElementParameters: The atomic number (Z_i), mass number (A_i) and mean excitation energy (I_i) of the relevant elements.
+* CTnumbers: The measured CT numbers for the used tissue-equivalent phantom inserts, scanned in the head and body geometry as well as for additional evaluation measurements. Fields that need to be filled by the user are highlighted in orange.
+* PhantomInserts: Elemental composition data for the used tissue-equivalent phantom inserts. The needed user input is the batch-specific mass density and, if relevant (not mandatory), the measured stopping-power ratio (SPR) for the inserts. Please note the inserts should be listed in the same order as in the sheet ‘CTnumbers’.
+* TabulatedHumanTissues: The material parameters for the tabulated human tissues of a subset of the tissues described by Woodard and White (1986). DOI: https://doi.org/10.1259/0007-1285-59-708-1209. Here no user input is needed.
+* ElementParameters: The atomic number (Z_i), mass number (A_i) and mean excitation energy (I_i) of the relevant elements. Here, typically, no user input is needed.
 
 It is advised to fill the measured CT numbers into ‘Blank’ Excel files created for each tested phantom (“BLANK_DataForCTCalibration_GammexAEDphantom.xlsx”, “BLANK_DataForCTCalibration_EPTNphantom.xlsx”, or “BLANK_DataForCTCalibration_QRMphantom.xlsx).
 
