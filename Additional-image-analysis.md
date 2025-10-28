@@ -1,7 +1,7 @@
 # Line profile analysis
 The investigation of line profiles is emphasized in the guide to recognize imaging artifacts. As this typically cannot be done directly at the CT scanner or within the treatment planning system, additional software is needed. 
 
-## ImageJ/FiJi
+## ImageJ/Fiji
 [ImageJ/Fiji](https://imagej.net/software/fiji/) is a free, open-source image processing software that allows for a straightforward investigation of image data. For installation, please follow the instructions on their website.
 
 CT images can be loaded into Fiji as image stats via ‘File --> Import --> Image Sequence…’ and selecting an image from the stack. In the import dialogue window, no scaling or color space conversion should be selected.  
