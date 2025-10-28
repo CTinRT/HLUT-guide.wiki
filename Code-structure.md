@@ -8,7 +8,9 @@ The codes consist of a main file (main.py or main.m) where all the input paramet
 * recon_type: Can either be ‘regular’ or ‘DD’, where ‘regular’ indicates regular CT reconstruction, while ‘DD’ indicates that the input is Siemens Healthineers DirectDensity CT images.
 * output_folder_name: The folder where the output from the script should be stored. A subfolder will be created within this folder.
 * e_prot: Initial energy of the particle beam – this parameter is ignored in case ‘output_parameter’ is MD or RED, but e_prot should be stated anyway for smooth execution of the code.
-The code accepts multiple inputs for each parameter, however, the number of input values for each parameter should match, such that either a) one value for all parameters, b) the same number (>1) of values for all parameters, or c) one value for some parameters and the same number (>1) of values for the remaining parameters. 
+
+The code accepts multiple inputs for each parameter, however, the number of input values for each parameter should match, such that either a) one value for all parameters, b) the same number (>1) of values for all parameters, or c) one value for some parameters and the same number (>1) of values for the remaining parameters.
+ 
 The code provided on GitHub comes with example values for all parameters.
 The Python code can also run as command line tool by providing the input parameters as arguments.
 
