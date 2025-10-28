@@ -1,40 +1,29 @@
-The code has been implemented both in Python (version 3.9.16) and Matlab (version 2021a). Both codes perform the same steps; potential minimal residual differences result from different rounding behavior in Python and Matlab.
+The code has been tested both in Python (version 3.13) and Matlab (version 2023b). Both codes perform the same steps; potential minimal residual differences result from different rounding behavior in Python and Matlab.
 
-# Python code
-The python code consists of a main file (_main.py_), which loads resources from:
-* _calculations.py_, a module containing the HLUT creation algorithms 
-* _evaluations.py_, a module containing the evaluation algorithms and
-* _report.py_, a module for the creation of a pdf report containing all results 
+# Code
+The codes consist of a main file (main.py or main.m) where all the input parameters are to be stated. The input parameters are: 
+* input_folder_name: The folder where the Excel file, with the measured CT numbers, is stored.
+* file_name: The name of the Excel file.
+* output_parameter: Can either be ‘MD’, ‘RED’, or ‘SPR’, where MD and RED can be used for photon therapy, while SPR can be used for particle therapy. 
+* recon_type: Can either be ‘regular’ or ‘DD’, where ‘regular’ indicates regular CT reconstruction, while ‘DD’ indicates that the input is Siemens Healthineers DirectDensity CT images.
+* output_folder_name: The folder where the output from the script should be stored. A subfolder will be created within this folder.
+* e_prot: Initial energy of the particle beam – this parameter is ignored in case ‘output_parameter’ is MD or RED, but e_prot should be stated anyway for smooth execution of the code.
+The code accepts multiple inputs for each parameter, however, the number of input values for each parameter should match, such that either a) one value for all parameters, b) the same number (>1) of values for all parameters, or c) one value for some parameters and the same number (>1) of values for the remaining parameters. 
+The code provided on GitHub comes with example values for all parameters.
+The Python code can also run as command line tool by providing the input parameters as arguments.
 
-The results are saved in a subfolder Results/ which contains:
-* .txt files containing the HLUTs for the head and body phantom setup as well as the HLUT for the averaged CT numbers (named e.g. HLUT_head.txt). The file contains a header; 4 spaces are used as separators.
-* .csv files containing the HLUT without a header and with a comma as separator, as required by RayStation for direct import of the HLUT. 
-* .pdf files containing the respective plots of the HLUTs.
-* Plots and .txt files of the individual evaluation steps (named “Eval_step1_” etc.) saved in the subfolder “for_report”.
-* A pdf report containing the HLUTs and the results of all evaluation steps, named "HLUT_evaluation_[date].pdf".
+If more than one value is given for some/all parameters, the code will loop over the parameter values, and it will make individual output subfolders for each run of the code.
+
+The folder ‘utils’ contains additional scripts called by the main script. These include scripts to generate and evaluate a Hounsfield look-up table based on the CT numbers provided by the user in the Excel file.
+
+The output includes:
+* Three .txt files containing the HLUTs for the head and body phantom setup as well as the HLUT for the averaged CT numbers (named e.g. HLUT_head.txt). The file contains a header.
+* Three .csv files containing the HLUT without a header and with a comma as separator, as required by RayStation for direct import of the HLUT.
+* Figures of the generated HLUTs and of the evaluations.
+* A PDF report containing the HLUTs and the results of all evaluation steps.
 
 ## Required Python packages
-The necessary python packages to run the script are saved in _HLUT_calibration.yaml_:
-
-| Package | Tested with version | Installation via|
-| ------------- | ------------- | ------------- |
-| [Numpy](https://numpy.org/) | 1.23.5 | conda or pip |
-|[Matplotlib](https://matplotlib.org/)|3.7.1| conda or pip |
-|[Scipy](https://scipy.org/)|1.10.1| conda or pip |
-|[Scikit-learn](https://scikit-learn.org/)|1.2.2| conda or pip |
-|[pandas](https://pandas.pydata.org/)|1.5.3| conda or pip |
-|[reportlab](https://docs.reportlab.com/)|3.6.12| conda or pip | 
-|[svg2rlg](https://pypi.org/project/svg2rlg/)|1.5.1| pip |
-|[logger](https://pypi.org/project/logger/)|1.4| pip |
-|[Openpyxl](https://openpyxl.readthedocs.io/en/stable/)|3.0.10| conda or pip |
-
-
-# Matlab Code
-The Matlab code consists of a main file (_main.m_) and a number of functions saved in the folder “Extra_files” for HLUT creation and evaluation. Results are saved in a subfolder Results/ which contains results similar to the ones described above for the python code, in summary:
-
-* .txt and .csv files containing the three HLUTs (named e.g. HLUT_Head.txt).
-* .png files containing the respective plots of the HLUTs, as well as for the individual evaluation steps. 
-* A pdf report containing the HLUTs and the results of all evaluation steps.
+After setting up [Python](https://www.python.org/downloads/release/python-3139/) on the computer, the necessary python packages to run the script can be found in Python/utils/requirements.txt. To install the packages within the python environment, you can run pip install -r requirements.txt out of the folder of the requirements.txt in a command prompt.
 
 ## Required Matlab packages
 The required Matlab packages include: 
