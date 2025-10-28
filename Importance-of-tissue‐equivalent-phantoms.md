@@ -7,7 +7,7 @@ The hybrid approach is only admissible for phantoms tissue-equivalent for proton
 CT scans of a tissue-equivalent guide-compliant phantom (Gammex Advanced Electron Density Phantom, Sun Nuclear) and a phantom insufficiently tissue-equivalent for protons (CIRS 062M, Sun Nuclear) were acquired with a SOMATOM Confidence CT scanner (Siemens Healthineers, Forchheim, Germany) at 120 kVp and reconstructed with a Qr40 kernel, SAFIRE level 3, and iterative beam hardening correction (iBHC) of bone. Following the consensus guide, the soft tissues were scanned separately, while the bone inserts were scanned one at a time, placed in the middle of the phantom. For both phantoms, the inner head geometry was used. Elemental composition and measured CT numbers are saved in the excel sheet PhantomInserts.
 
 ## CT number estimation
-For each phantom separately, the measured CT numbers and the chemical compositions of the phantom inserts were used to calibrate two different CT number estimation methods, namely the approach of Scheider et al. [2] and the Karolisnka method described in Ödén et al [3]. 
+For each phantom separately, the measured CT numbers and the chemical compositions of the phantom inserts were used to calibrate two different CT number estimation methods, namely the approach of Scheider et al. [2] and the Karolinska method described in Ödén et al [3]. 
 Each of the four resulting combinations were applied to the tabulated human tissues given by Woodard and White [4] as listed in the consensus guide. The resulting estimated CT numbers are listed in the sheet TabulatedHumanTissues.
 
 ## Influence of tissue-equivalency	
