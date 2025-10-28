@@ -1,4 +1,4 @@
-# Excel Sheet overview
+# Excel sheet overview
 The center-specific phantom CT data is imported via the prepared excel files. The exemplary Excel files, each contain five sheets:
 
 * README: Which explains in detail how to adjust the Excel file for the user-specific data. Please read this before adjusting the data in the other sheets.
