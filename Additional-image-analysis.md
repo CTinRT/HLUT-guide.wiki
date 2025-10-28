@@ -6,7 +6,7 @@ The investigation of line profiles is emphasized in the guide to recognize imagi
 
 CT images can be loaded into Fiji as image stats via ‘File --> Import --> Image Sequence…’ and selecting an image from the stack. In the import dialogue window, no scaling or color space conversion should be selected.  
 
-A line profile can be created by selecting the straight line tool in the control bar (1), drawing the line with a pressed mouse button in the image and pressing Ctrl + K. The line profile opens in a separate window (2). By clicking the “Live” button in the plot window (3), it is possible to immediately plot any adjustment of the line drawn in the image, either by moving the ends or by scrolling through the stack. 
+A line profile can be created by selecting the straight-line tool in the control bar (1), drawing the line with a pressed mouse button in the image and pressing Ctrl + K. The line profile opens in a separate window (2). By clicking the “Live” button in the plot window (3), it is possible to immediately plot any adjustment of the line drawn in the image, either by moving the ends or by scrolling through the stack. 
 
 ![grafik](https://user-images.githubusercontent.com/118700879/234152751-842e6ea4-2b9d-4f25-9a71-da45317186c8.png)
 
