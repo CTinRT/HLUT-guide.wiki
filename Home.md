@@ -5,6 +5,7 @@ The repository includes:
 * Excel files with exemplary CT number measurements of different tissue-equivalent calibration phantoms scanned at different CT scanners. Blank Excel files which can be adapted to match the CT scans performed by the user are also provided for each tested tissue-equivalent phantom for easy input.
 * A Python code for generating and evaluating HLUTs based on these CT measurements.
 * A Matlab code for generating and evaluating HLUTs based on these CT measurements.
+
 The Python and Matlab codes are equivalent and give the same results.
 
 # Acknowledgements
